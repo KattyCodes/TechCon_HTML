@@ -58,36 +58,16 @@
 
       <section>
         <h3>Contact Us Form</h3>
+        <!-- prettier-ignore -->
         <form action="submit_contact.php" method="POST">
           <label for="name">Full Name:</label>
-          <input
-            type="text"
-            id="name"
-            name="name"
-            required
-            placeholder="Enter your full name"
-          />
-          <br /><br />
+          <input type="text" id="name" name="name" required placeholder="Enter your full name"/><br><br>
 
           <label for="email">Email Address:</label>
-          <input
-            type="email"
-            id="email"
-            name="email"
-            required
-            placeholder="Enter your email"
-          />
-          <br /><br />
+          <input type="email" id="email" name="email" required placeholder="Enter your email"/><br><br>
 
           <label for="message">Message:</label>
-          <textarea
-            id="message"
-            name="message"
-            rows="4"
-            required
-            placeholder="Your message"
-          ></textarea>
-          <br /><br />
+          <textarea id="message" name="message" rows="4" required placeholder="Your message"></textarea><br><br>
 
           <button type="submit">Send Message</button>
         </form>
